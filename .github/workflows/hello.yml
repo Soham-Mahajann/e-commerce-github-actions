@@ -10,7 +10,7 @@ on:
 jobs:
  
   greet: 
-    runs: uduntu-latest
+    runs-on: uduntu-latest
     
     steps:
       - name: Say Hello
