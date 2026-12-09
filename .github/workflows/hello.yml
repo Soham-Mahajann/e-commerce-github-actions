@@ -1,0 +1,18 @@
+#goal - say hello in the wk and tell the title of the repo
+
+#start wuth naming the workflow 
+name: hello
+
+on: 
+  push: 
+    
+
+jobs:
+ 
+  greet:
+  
+    runs: uduntu-latest
+    
+    steps:
+      - name: Say Hello
+        run: echo "HELLO DOSTO"
