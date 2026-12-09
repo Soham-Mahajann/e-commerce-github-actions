@@ -9,8 +9,7 @@ on:
 
 jobs:
  
-  greet:
-  
+  greet: 
     runs: uduntu-latest
     
     steps:
