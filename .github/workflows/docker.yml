@@ -32,4 +32,5 @@ jobs:
                 context: .
                 push: true
                 tags: ${{ vars.DOCKERHUB_USERNAME }}/e-commerce-python:latest
+                load: true
 
