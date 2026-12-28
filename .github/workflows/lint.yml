@@ -10,8 +10,8 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Code Checkout
-            - uses: actions/checkout@v7
+              uses: actions/checkout@v7
 
             - name: Code Lint
-            - run: ruff check .
+            run: ruff check .
 
