@@ -13,5 +13,5 @@ jobs:
               uses: actions/checkout@v7
 
             - name: Code Lint
-            run: ruff check .
+              run: ruff check .
 
