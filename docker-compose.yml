@@ -1,0 +1,5 @@
+services: 
+  app: 
+    image: sohammahajan06/e-commerce-github-actions:latest
+    ports:
+      - "80:80"
