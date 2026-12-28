@@ -6,7 +6,7 @@ on:
   push:
 
 jobs: 
-    code-linter:
+    code-linter-and-tester:
         runs-on: ubuntu-latest
         steps:
             - name: Code Checkout
@@ -23,3 +23,5 @@ jobs:
             - name: Code Lint
               run: ruff check .
 
+            - name: Code Test
+              run: pytest
